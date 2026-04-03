@@ -1,0 +1,9 @@
+from enum import Enum
+
+
+class Event(Enum):
+    ORDER_CREATED    = "ORDER_CREATED"
+    PAYMENT_FAILED   = "PAYMENT_FAILED"
+    PACKAGE_SHIPPED  = "PACKAGE_SHIPPED"
+    HIGH_VALUE_ORDER = "HIGH_VALUE_ORDER"
+
